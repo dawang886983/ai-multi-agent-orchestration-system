@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Multi-Agent UI</title></head>
+<body>
+<h1>Agent System</h1>
+<button onclick="run()">Run</button>
+<pre id="out"></pre>
+<script>
+async function run(){
+ let res = await fetch('/run');
+ let data = await res.json();
+ document.getElementById('out').innerText = JSON.stringify(data,null,2);
+}
+</script>
+</body>
+</html>
